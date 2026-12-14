@@ -1,16 +1,40 @@
-# Release Overview
-This standard building block is an example of how to use Vuforia Expert Capture API to build a reporting application in Thingworx that collects and display various charts based on the statistics generated in VEC. Please note that this is a non-production example for demo use only.
+# PTCSC.VECReporting
 
+This demo building block uses the Vuforia Expert Capture API to display procedures, sessions, and step statistics in ThingWorx. It includes list views, session details, and charts for procedures, users, and individual steps.
 
-# Authors
-Dumitru Zanfir (dzanfir at ptc.com) - UI design
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/download/v1.0.0/PTCSC.VECReporting_V1.0.0_UserManual.docx)
 
-Stefan Neagu (sneagu at ptc.com) - Thingworx development
+## Requirements
+
+The manual documents ThingWorx 9.5.0 and PTC Common Building Blocks and Solution Framework 9.5.0 b04. You need an Expert Capture organization ID and an API key authorized to read its reporting data. This sample is for demonstration use.
+
+## Install and try the reports
+
+1. Install the PTC base common building blocks, then import `PTCSC.VECReporting_V1.0.0_Export.xml` using Composer.
+2. On `PTCSC.VECReporting.Manager`, configure the organization ID and API key.
+3. Open `PTCSC.VECReporting.ProceduresList_MU` or `PTCSC.VECReporting.SessionsList_MU`. Select a date range and status, then choose **Go** to load the results.
+4. To inspect an individual session, select a session with a valid serial number and choose **View details**.
+
+## Report views
+
+| Mashup | What it shows |
+| --- | --- |
+| `PTCSC.VECReporting.ProceduresCharts_MU` | Step outcomes and session counts grouped by user for a procedure. |
+| `PTCSC.VECReporting.UserCharts_MU` | Step outcomes, session counts, duration, and completion for one user. |
+| `PTCSC.VECReporting.OverviewCharts_MU` | Duration and step statistics across selected procedures. |
+| `PTCSC.VECReporting.StepDetailCharts_MU` | Passed and failed outcomes grouped by step number. |
+
+For examples you can adapt to your own reports, see `PTCSC.VECReporting.Management_TS` and the service tables in the manual.
+
+## Authors
+
+- Dumitru Zanfir, UI design
+- Stefan Neagu, ThingWorx development
 
 <!-- VELOTIC-LEGAL-START (INTERIM) -->
 ### Disclaimer
 This sample code is not a Velotic product, is not supported by Velotic, and has not been reviewed for security. Velotic will not accept support cases for it and has no obligation to maintain, update or fix it. It was written for specific product versions at a specific point in time and may not work with other versions. You assume all risk of using it, including security risk.
 
 ### License
-Licensed under the MIT License (see LICENSE). Copyright © 2026 InnovatePro Management USA LLC d/b/a Velotic.
+Distributed under the [MIT License](LICENSE).
 <!-- VELOTIC-LEGAL-END -->
