@@ -2,7 +2,7 @@
 
 This demo building block uses the Vuforia Expert Capture API to display procedures, sessions, and step statistics in ThingWorx. It includes list views, session details, and charts for procedures, users, and individual steps.
 
-[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/download/v1.0.0/PTCSC.VECReporting_V1.0.0_UserManual.docx)
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/tag/v1.0.0) · [User manual](https://github.com/Velotic-Field/PTCSC.VECReporting/releases/download/v1.0.0/PTCSC.VECReporting_V1.0.0_UserManual.docx)
 
 ## Requirements
 
